@@ -29,7 +29,7 @@ For COM3D2.5, use that game's `Sybaris\UnityInjector\` directory and omit the IK
 The plugin DLL has the same name in both archives, but the builds are not interchangeable.
 
 `PluginExt.dll` is required and is **not** bundled — it is shared by every ExPluginBase plugin.
-Get it from https://github.com/asm256/ExPluginBase/releases and put it in the same folder.
+Get it from https://github.com/asm256/ExPluginBase/releases and put it in the `COM3D2\Sybaris` folder.
 
 The archive also ships the default `Config/`. **If you already have a `Config/` you have customized,
 back it up before extracting** — extracting over it replaces your settings with the defaults. To keep
@@ -76,7 +76,7 @@ COM3D2.5 请使用该游戏的 `Sybaris\UnityInjector\` 目录，不要复制 IK
 两个安装包的插件 DLL 文件名相同，但不能互换使用。
 
 `PluginExt.dll` 是必需的，但**不在包内**——它由所有 ExPluginBase 插件共用。
-请从 https://github.com/asm256/ExPluginBase/releases 下载后放进同一个目录。
+请从 https://github.com/asm256/ExPluginBase/releases 下载后放进 `COM3D2\Sybaris` 目录。
 
 包内还带有默认的 `Config/`。**如果你已经有一份改过的 `Config/`，解压前请先备份**——
 直接覆盖会把你的设置换回默认值。想保留设置就只解压插件 DLL；COM3D2 2.x 还需解压 IKO132 模块。
