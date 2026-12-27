@@ -50,6 +50,8 @@ Install the archive matching your game into its `Sybaris\UnityInjector` director
 - COM3D2.5 3.x: use `COM3D2.5.XtMasterSlave.Plugin-<version>.zip`. Its IK adapter is built into
   `COM3D2.XtMasterSlave.Plugin.dll`; do not copy the 2.x IKO132 module into this installation.
 
+`COM3D2.XtMS.Patcher.dll` is not needed; please delete it if you have it.
+
 The plugin DLL has the same name in both archives. **Do not install both builds into the same game.**
 Back up customized `Config/` files before extracting; install only the plugin binaries to keep your settings.
 
@@ -137,6 +139,8 @@ COM3D2.5 版本仍需游戏内验证，编译通过不代表已经完成实机�
   `COM3D2.XtMasterSlave.IKO132.xdll` 和 `COM3D2.XtMasterSlave.Plugin.dll`。
 - COM3D2.5 3.x：使用 `COM3D2.5.XtMasterSlave.Plugin-<version>.zip`，IK 适配器已内置于
   `COM3D2.XtMasterSlave.Plugin.dll`，不要额外复制 2.x 的 IKO132 模块。
+
+不需要 `COM3D2.XtMS.Patcher.dll` 如果你有请删除
 
 两个版本的插件 DLL 文件名相同，**不要在同一个游戏中混装**。
 覆盖安装前请备份自定义的 `Config/`；如果要保留设置，只解压插件二进制文件。
